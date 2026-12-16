@@ -45,7 +45,6 @@ src/
   genv3.py            генератор кандидатов
   s1.py               первая ступень
   s2.py               бустинг, метрики, answer.csv
-  make_figures.py     графики в docs/figures
   export_scores.py    выгрузка оценок первой ступени для энкодера
   train_encoder.py    энкодер и финальный бустинг (нужен GPU)
 tests/                тесты генератора, метрики и разбора данных
