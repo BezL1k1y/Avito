@@ -17,10 +17,6 @@
 | val | 0.873 | 0.930 | 0.944 | 0.865 | 0.753 |
 | Stepik | 0.874 | 0.938 | 0.941 | 0.882 | 0.734 |
 
-## Визуализация
-
-![Макро-F1 по этапам](docs/figures/progress.png)
-
 ### По категориям
 
 | val | Goods | Transport | Realty | Services | Макро |
@@ -29,23 +25,6 @@
 | TF-IDF + LogReg | 0.848 | 0.858 | 0.750 | 0.561 | 0.754 |
 | Бустинг | 0.903 | 0.910 | 0.813 | 0.629 | 0.814 |
 | Бустинг + энкодер | **0.930** | **0.944** | **0.865** | **0.753** | **0.873** |
-
-![val по категориям](docs/figures/val_by_vertical.png)
-![Stepik по категориям](docs/figures/stepik_by_vertical.png)
-
-### Данные и генератор кандидатов
-
-![Баланс классов](docs/figures/data_balance.png)
-![Длина диалогов](docs/figures/dialog_length.png)
-![Покрытие генератора](docs/figures/generator_coverage.png)
-
-### Обучение энкодера
-
-![Loss энкодера](docs/figures/encoder_loss.png)
-
-Это loss на обучающей части, он не говорит о качестве на новых данных; для этого служат OOF и val.
-
-Перестроить графики: `python src/make_figures.py`
 
 ## Подход
 
